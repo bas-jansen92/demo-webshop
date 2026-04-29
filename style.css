@@ -258,6 +258,57 @@ input[type="text"]:focus {
 #basketList li {
   background: none !important;
 }
+.basket-item {
+  border-bottom: 1px solid #ececec;
+  padding: 0.8rem 0 !important;
+}
+.basket-item-main {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.7rem;
+}
+.basket-item-details {
+  text-align: left;
+}
+.basket-item-title {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.basket-item-meta {
+  font-size: 0.95rem;
+  color: #555;
+}
+.basket-item-actions {
+  display: flex;
+  gap: 0.55rem;
+  margin-top: 0.6rem;
+}
+.basket-item-actions button {
+  font-size: 0.95rem;
+  padding: 0.45rem 0.95rem;
+}
+.qty-btn {
+  background: #2e7d32;
+  color: #fff;
+  border: 2px solid #111;
+}
+.qty-btn:hover {
+  background: #1b5e20;
+}
+.remove-btn {
+  background: #e53935;
+  color: #fff;
+  border: 2px solid #111;
+}
+.remove-btn:hover {
+  background: #b71c1c;
+}
+.basket-total {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 0.75rem 0 0.25rem;
+}
 .cart-buttons-row {
   display: flex;
   flex-direction: row;
